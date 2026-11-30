@@ -1,5 +1,5 @@
 # Mr.Medic
-  Mr. Medic is a medical healthcare service that comes with **both web version and android/iOS version with REST API in node.js** is used to keep and track record of a patient's medical reports which can be used by doctors to get reference, and register current report of patient online which will, then be linked to patient's medical record. This app runs on the node.js backend and uses MongoDB atlas service for storing data online. The application is deployed on heroku so it can be used by the links provided. To view abstract, [click here](/abstract.pdf).
+  Mr. Medic is a medical healthcare service that comes with **both web version and android/iOS version with REST API in node.js** is used to keep and track record of a patient's medical reports which can be used by doctors to get reference, and register current report of patient online which will, then be linked to patient's medical record. This app runs on the node.js backend and uses MongoDB atlas service for storing data online. To view abstract, [click here](/abstract.pdf).
   
 ## Web App
 <br><br>
@@ -46,7 +46,7 @@ flutter run
 ```
 -Login credentials(Dummy Users) for app:
 ```
-patient-username:  abbas@email.com
+patient-username:  syed@email.com
 patient-password:  12345
 
 doctor-username:  doctorNew@email.com
@@ -94,4 +94,4 @@ This will install all the required dependencies for the API. To start the server
 npm start
 ```
 *The server will run on port 5000.*  
-Alternatively API can also be fetched directly from heroku and using the respective routes. Link for route to test the [Root Path](https://evening-dusk-90900.herokuapp.com).  
+
