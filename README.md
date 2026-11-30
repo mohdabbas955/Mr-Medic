@@ -4,7 +4,7 @@
 ## Web App
 <br><br>
   <img src="/screenshots/webApp.jpg" width="100%" height="625px">
-The web App/ web Portal is build using React which is deployed on heroku at https://pacific-chamber-91721.herokuapp.com/.
+The web App/ web Portal is build using React.
 The WebApp gives the facility to 
 - Search Doctors according to area location
 - Search Patient according to name
@@ -46,7 +46,7 @@ flutter run
 ```
 -Login credentials(Dummy Users) for app:
 ```
-patient-username:  ishan@email.com
+patient-username:  abbas@email.com
 patient-password:  12345
 
 doctor-username:  doctorNew@email.com
