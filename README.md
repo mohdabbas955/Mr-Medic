@@ -84,7 +84,8 @@ samples, guidance on mobile development, and a full API reference.
 * After scanning a new report (current report) will also be generated for patient's latest visit to doctor.
 
 ## Node API
-This application is based on REST API build in node.js. API is deployed on heroku at https://evening-dusk-90900.herokuapp.com . To set up the node API move to the node_api directory and run the following command in terminal/command prompt:
+This application is based on REST API build in node.js.
+To set up the node API move to the node_api directory and run the following command in terminal/command prompt:
 ```
 npm install
 ```
